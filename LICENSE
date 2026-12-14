@@ -1,0 +1,13 @@
+SameView
+
+This repository hosts the distribution of SameView. It contains two parts
+under two different licenses:
+
+- Unity part (com.ryoevo9.sameview, shipped as a compiled DLL):
+    Proprietary. Copyright (c) 2026 ryoevo9. All rights reserved.
+    Licensed to the purchaser only; redistribution is NOT permitted.
+    See docs/vpm/<package>.zip -> LICENSE.txt for the full terms.
+
+- Blender part (sameview, Blender extension):
+    GPL-3.0-or-later. The source is included inside the extension zip
+    (docs/blender/sameview-*.zip -> LICENSE.txt).

@@ -1,0 +1,8 @@
+# Published to GitHub: only the built distribution (docs/) and the product docs.
+# The source and the build toolchain stay local, so the Unity code is not public.
+元/
+配布を作る.py
+配布/
+BOOTH/
+__pycache__/
+*.pyc
